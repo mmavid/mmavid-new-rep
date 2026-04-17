@@ -372,3 +372,81 @@
 // let b = a.split(' ').map(s => s.charAt(0).toUpperCase() + s.slice(1)).join(' ');
 // console.log(b);
 // 
+// // задание 2.5
+// let arr1 = '023m0df0dfg0'
+// let arr2 = []
+// for (let i = 0; i < arr1.length; i++) {
+//     if(arr1[i] === '0'){
+//         arr2.push(i)
+//     }
+// }
+// console.log(arr2);
+// //////
+// let arr3 = 'abcdefg'
+// let arr4 = ''
+// for (let i = 0; i < arr3.length; i++) {
+//     if((i + 1) % 3 !== 0){
+//         arr4 += arr3[i]      
+//     }
+// }
+// console.log(arr4);
+// //////
+// let arr5 = [1, 2, 3, 4, 5, 6]
+// let chet = 0
+// let nechet = 0
+// for (let i = 0; i < arr5.length; i++) {
+//     if(i % 2 == 0){
+//         chet+= arr5[i];
+//     }
+//     else{
+//         nechet+= arr5[i]
+//     }
+// }
+// console.log(chet / nechet);
+//////
+// задание 2.6
+// let arr1 = 'jv95nfg083fg'
+// let arr2 = []
+// for (let i = 0; i < arr1.length; i++) {
+//     if(0 <= arr1[i] && arr1[i] <= 9)
+//         arr2.push(i)
+// }
+// console.log(arr2);
+// //////
+// let arr1 = [123, 456, 789]
+// let res = []
+// for (let i = 0; i < arr1.length; i++) {
+//     res.push(Number(arr1[i].toString().split('').reverse().join('')))
+// }
+// console.log('1 - ', arr1);
+// console.log('2 - ',res);
+//////
+// let str1 = '1234567'
+// let str2 = ''
+// for (let i = 0; i < str1.length; i++) {
+//     if(i > 0 && (str1.length - i) % 3 === 0) str2 += ' '
+//     str2 += str1[i]
+// }
+// console.log(str2);
+//////
+// let str = 'AbCdE'
+// str = str.split('')
+// for (let i = 0; i < str.length; i++) {
+//     if(i % 2 == 0)
+//     str[i] = str[i].toLowerCase()
+//     else
+//     str[i] = str[i].toUpperCase() 
+// }
+// str = str.join('')
+// console.log(str);
+//////
+// let arr = [1, 2, 3, 4, 5, 6]
+// let arr2 = []
+// for (let i = 0; i < arr.length; i+=2) {
+//     arr2.push(Number(String(arr[i]) + String(arr[i + 1])))
+// }
+// console.log(arr2);
+//////
+let str = 'aaa bbb ccc eee fff'
+let str2 = str.split(' ').map(s => s.charAt(0).toUpperCase() + s.slice(1)).join(' ');
+console.log(str2);
