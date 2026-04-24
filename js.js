@@ -447,6 +447,53 @@
 // }
 // console.log(arr2);
 //////
-let str = 'aaa bbb ccc eee fff'
-let str2 = str.split(' ').map(s => s.charAt(0).toUpperCase() + s.slice(1)).join(' ');
-console.log(str2);
+// let str = 'aaa bbb ccc eee fff'
+// let str2 = str.split(' ').map(s => s.charAt(0).toUpperCase() + s.slice(1)).join(' ');
+// console.log(str2);
+
+// задание 2.7
+// let str = 'a bc def ghij'
+// let res = str.split(' ').map(w => {
+//     if (w.length <= 3) {
+//         return w.toUpperCase();
+//     } 
+//     else {
+//         return w;
+//     }
+// }).join(' ');
+// console.log(res);
+////// 
+// let str = 'w'
+// if(str == str.toUpperCase()){
+//     console.log('верх');
+    
+// }
+// else{
+//     console.log('низ');
+    
+// }
+//////
+// let a = 123789
+// let b = ''
+// let str = String(a)
+// for (let i = 0; i < str.length; i++) {
+//     if(str[i] % 2 == 0)
+//         b += str[i]
+// }
+// console.log(b);
+//////
+
+// задание 2.8
+let str = 'uTkA'
+let a = 0
+for (let i = 0; i < str.length; i++) {
+    if(a[i] === a.toUpperCase() && a[i] !== a.toLowerCase()){
+        a++
+    }
+}
+if(a > 2){
+    console.log('больше');
+}else{
+    console.log('меньше');
+}
+
